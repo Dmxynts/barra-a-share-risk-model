@@ -1,0 +1,35 @@
+[project]
+name = "barra-a-share"
+version = "0.1.0"
+description = "A-share Barra CNE5 structured multi-factor risk model (Baostock + low-frequency iFinD supplement)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "baostock>=0.8.9",
+    "cvxpy>=1.6.0",
+    "duckdb>=1.1.0",
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "polars>=1.10.0",
+    "pyarrow>=17.0.0",
+    "requests>=2.32.0",
+    "scipy>=1.13.0",
+    "statsmodels>=0.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/barra"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

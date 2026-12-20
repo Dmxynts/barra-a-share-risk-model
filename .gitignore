@@ -1,0 +1,14 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local data cache & secrets (never commit financial data or tokens)
+data/
+reports/generated/
+.env
+*.duckdb
+*.duckdb.wal
+*.parquet
